@@ -1,0 +1,57 @@
+/* ============================================================================
+   ÇOCUK ROTASI — MARKA TASARIM SİSTEMİ (TOKENS)
+   ============================================================================ */
+:root {
+  /* Zorunlu Marka Renk Paleti */
+  --color-navy: #1B4F72;         /* Rota Lacivert — Güven, başlıklar, ana metinler */
+  --color-navy-dark: #143D59;    /* Koyu Lacivert — Hover ve derin kontrast */
+  --color-navy-body: #335771;    /* Gövde metni için yumuşatılmış lacivert */
+  --color-navy-muted: #55748C;   /* İkincil açıklamalar ve küçük notlar */
+
+  --color-orange: #F47C20;       /* Rota Turuncu — CTA butonları ve önemli vurgular */
+  --color-orange-hover: #DC6A14; /* Turuncu hover */
+  --color-orange-tint: #FDECE0;  /* Turuncu yumuşak pastel zemin */
+
+  --color-aqua: #7CCFD8;         /* Su Mavisi — Sakinlik, ikincil alanlar */
+  --color-aqua-tint: #E6F6F8;    /* Su mavisi pastel kart zemini */
+  --color-aqua-deep: #247885;    /* Erişilebilir kontrastlı su mavisi metin */
+
+  --color-sun: #FFC845;          /* Güneş Sarısı — İkonlar ve sıcak vurgular */
+  --color-sun-tint: #FFF4D6;     /* Sarı pastel zemin */
+  --color-sun-deep: #9A6B00;     /* Erişilebilir kontrastlı sarı vurgu metni */
+
+  --color-cream: #FFF7EC;        /* Krem — Ana arka plan */
+  --color-cream-soft: #FDF2E2;   /* İkincil sıcak krem bölüm zemini */
+  --color-cream-card: #FFFDF9;   /* Kart yüzeyi (saf beyaz yerine sıcak krem ton) */
+
+  /* Durum Renkleri (Pastel ve Dengeli) */
+  --color-success-bg: #E6F5EE;
+  --color-success-text: #1B6B46;
+  --color-error-bg: #FDECEB;
+  --color-error-text: #A82E26;
+  --color-warning-bg: #FFF5DD;
+  --color-warning-text: #7A5200;
+
+  /* Kenarlık ve Yumuşak Gölgeler (Aşırı gölgeden kaçınılır) */
+  --border-subtle: rgba(27, 79, 114, 0.11);
+  --border-strong: rgba(27, 79, 114, 0.22);
+  --shadow-soft: 0 6px 20px rgba(27, 79, 114, 0.05);
+  --shadow-card-hover: 0 12px 28px rgba(27, 79, 114, 0.08);
+  --shadow-cta: 0 8px 20px rgba(244, 124, 32, 0.24);
+
+  /* Tipografi */
+  --font-sans: "Poppins", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  /* Köşe Yarıçapları */
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 24px;
+  --radius-xl: 30px;
+  --radius-pill: 999px;
+
+  /* Düzen Ölçüleri */
+  --container-max: 1140px;
+  --container-narrow: 840px;
+  --header-height: 74px;
+  --section-py: 4.75rem;
+}
